@@ -11,5 +11,9 @@ class splitwiseApp {
         double perPersonShare = totalAmount/numFriends;
         System.out.println(perPersonShare);
         System.out.println(payerName);
+        String expenseLine = payerName + " paid ₹" + totalAmount;
+        String shareLine = "Each person pays:" + perPersonShare;
+        System.out.println(expenseLine);
+        System.out.println(shareLine);
     }
 }
