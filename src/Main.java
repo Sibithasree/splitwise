@@ -1,0 +1,7 @@
+class splitwiseApp {
+    public static void main(String[] args) {
+        System.out.println("===SPLITWISE===");
+        System.out.println("Track shared expense with friends");
+        System.out.println("Ready, More feature coming in next lessons");
+    }
+}
