@@ -3,5 +3,9 @@ class splitwiseApp {
         System.out.println("===SPLITWISE===");
         System.out.println("Track shared expense with friends");
         System.out.println("Ready, More feature coming in next lessons");
+        double totalAmount = 500.0;
+        int numFriends = 3;
+        System.out.println(totalAmount);
+        System.out.println(numFriends);
     }
 }
