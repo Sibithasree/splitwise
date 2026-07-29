@@ -1,7 +1,6 @@
-package SplitWise;
 import java.util.ArrayList;
 import java.util.Scanner;
-public class SplitwiseApp
+public class Main
 {
     public static void main(String[] args)
     {
