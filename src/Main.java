@@ -1,7 +1,7 @@
 import java.util.ArrayList;
 import java.util.Scanner;
 
-public class SplitwiseApp {
+public class Main {
 
     public static void addFriend(Scanner input, ArrayList<String> friends) {
         System.out.print("Friend name: ");
