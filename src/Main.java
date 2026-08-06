@@ -1,4 +1,8 @@
 package SplitWise;
+package SplitWise.app;
+import SplitWise.model.ExpenseLine;
+import SplitWise.model.Friends;
+
 import java.util.ArrayList;
 import java.util.Scanner;
 public class SplitwiseApp
@@ -55,12 +59,10 @@ public class SplitwiseApp
                     }
                     else
                     {
-                        System.out.println("Friends:");
                         System.out.println("Friends(id):");
                     }
                     for (Friends name : friends)
                     {
-                        System.out.println("   " + name.getName() );
                         System.out.println(name.getName() +"-"+name.getId());
                     }
                 }
